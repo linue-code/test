@@ -3,7 +3,7 @@ set -u
 
 snap1=$(head -n 1 /proc/stat)
 read -r label user nice system idle iowait irq softirq steal rest <<< "$snap1"
-sleep 1
+sleep 3
 
 snap2=$(head -n 1 /proc/stat)
 read -r label2 user2 nice2 system2 idle2 iowait2 irq2 softirq2 steal2 rest2 <<< "$snap2"
